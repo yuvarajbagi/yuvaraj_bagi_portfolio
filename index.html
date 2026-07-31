@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yuvaraj Bagi | Data Analyst Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: black;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar h1 {
+      color: yellow;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 10px;
+    }
+
+    .navbar a {
+      background: yellow;
+      color: black;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .navbar a:hover {
+      background: white;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      gap: 40px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .hero img {
+      max-width: 300px;
+      border: 4px solid yellow;
+      border-radius: 10px;
+    }
+
+    .hero h2 {
+      color: yellow;
+      font-size: 36px;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #ddd;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .resume-btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: yellow;
+      color: black;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .socials a {
+      color: yellow;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 span {
+      color: yellow;
+    }
+
+    .about-content {
+      max-width: 800px;
+      margin: auto;
+      text-align: left;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .skill {
+      background: yellow;
+      color: black;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255,255,0,0.3);
+      transition: 0.3s;
+      text-align: left;
+    }
+
+    .card h3 {
+      color: yellow;
+      text-align: center;
+    }
+
+    .card .meta {
+      text-align: center;
+      color: #aaa;
+      font-size: 13px;
+      margin-top: -8px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 8px 0;
+    }
+
+    .card p b {
+      color: yellow;
+    }
+
+    .card:hover {
+      background: white;
+      color: black;
+      transform: translateY(-10px);
+    }
+
+    .card:hover .meta {
+      color: #333;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,0,0.3);
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <h1>Yuvaraj <span style="color:white;">Bagi</span></h1>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Hero -->
+<div class="hero" id="home">
+  <img src="YB.png" alt="Yuvaraj Bagi">
+  <div>
+    <h2>I’m Yuvaraj Bagi</h2>
+    <h1>Data Analyst | Business Intelligence</h1>
+    <p>
+      Results-driven Data Analyst with hands-on experience in SQL, Python, Power BI, and Tableau.
+      Skilled in data cleaning, EDA, ETL processes, and dashboard development.
+      Improved customer segmentation accuracy by 25% and reduced reporting time by 50%.
+    </p>
+
+    <a href="C:\Users\Vinaybagi\Desktop\portfolio\Yuvaraj_Bagi_Data_Analyst_Resume.pdf"class="resume-btn" target="_blank">Download Resume</a>
+
+    <div class="socials">
+      <a href="https://linkedin.com/in/yuvaraj-bagi-9b1863326" target="_blank">LinkedIn</a>
+      <a href="https://github.com/yuvarajbagi" target="_blank">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about">
+  <h2><span>About</span> Me</h2>
+  <div class="about-content">
+    <p><b style="color:yellow;">Name:</b> Yuvaraj Bagi</p>
+    <p><b style="color:yellow;">Email:</b> bagiyuvaraj5@gmail.com</p>
+    <p><b style="color:yellow;">Phone:</b> +91 7411188579</p>
+    <p><b style="color:yellow;">Location:</b> Karnataka, India</p>
+
+    <p>
+      I am a results-driven Data Analyst with 6 months of experience in analyzing datasets,
+      building dashboards, and generating insights. I specialize in SQL, Python, and Power BI,
+      with expertise in ETL processes, data modeling, and business intelligence reporting.
+    </p>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>My <span>Skills</span></h2>
+  <div class="skills">
+    <div class="skill">SQL</div>
+    <div class="skill">Python</div>
+    <div class="skill">Power BI</div>
+    <div class="skill">Tableau</div>
+    <div class="skill">Excel</div>
+    <div class="skill">ETL</div>
+    <div class="skill">Data Modeling</div>
+    <div class="skill">K-Means</div>
+    <div class="skill">Cloud Computing</div>
+    <div class="skill">Azure</div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+  <h2>My <span>Education</span></h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p>KLE’s SSMS BCA College, Athani</p>
+      <p>Rani Channamma University</p>
+      <p>2022 – 2025</p>
+      <p>73.63%</p>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <h2>My <span>Experience</span></h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Data Analyst Intern</h3>
+      <p>Rubixe AI Solutions</p>
+      <p>Jul 2025 – Dec 2025</p>
+      <p>
+        • Processed 100,000+ records using SQL & Python<br>
+        • Reduced errors by 20%<br>
+        • Built Power BI dashboards improving visibility by 30%<br>
+        • Developed K-Means model improving segmentation by 25%<br>
+        • Automated ETL pipelines reducing effort by 30%
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>My <span>Projects</span></h2>
+  <div class="card-container">
+
+    <div class="card">
+      <h3>HR Attrition & Workforce Analytics Dashboard</h3>
+      <div class="meta">SQL, Python, Power BI</div>
+      <p><b>Problem:</b> HR teams across 8 IT companies had no clear view of attrition, salary bands, and overtime trends buried in 50,000+ raw employee records.</p>
+      <p><b>Solution:</b> Cleaned and standardized the data — fixing inconsistent job titles and department tags — then wrote SQL queries to break down attrition, salary, and overtime patterns by department.</p>
+      <p><b>Outcome:</b> Interactive Power BI dashboard cut HR reporting time by 20% and left behind a documented, standardized, reusable workforce dataset.</p>
+    </div>
+
+    <div class="card">
+      <h3>Customer Data Analysis Dashboard</h3>
+      <div class="meta">SQL, Excel, Power BI &nbsp;|&nbsp; Apr 2025 – May 2025</div>
+      <p><b>Problem:</b> Leadership needed an ongoing view of sales, revenue, and retention, but the 99,457 raw transaction records contained entry errors and inconsistencies that would have skewed reporting.</p>
+      <p><b>Solution:</b> Cleaned and validated the transaction data, flagged records that didn't match expected patterns, built SQL queries to track sales trends and customer segments, and set up a recurring-refresh Power BI dashboard for ongoing quality monitoring.</p>
+      <p><b>Outcome:</b> A single, always-current dashboard for sales, revenue, retention, and order-volume KPIs, with data-entry issues caught before they reached leadership.</p>
+    </div>
+
+    <div class="card">
+      <h3>Customer Segmentation Analysis</h3>
+      <div class="meta">Python (Scikit-learn), SQL, Power BI &nbsp;|&nbsp; May 2025 – Jun 2025</div>
+      <p><b>Problem:</b> The business had no clear picture of which customers drove the most value, making it hard to target marketing spend effectively.</p>
+      <p><b>Solution:</b> Cleaned the dataset, ran exploratory analysis, and applied K-Means clustering to group customers into 4 behavior-based segments.</p>
+      <p><b>Outcome:</b> Identified the segment contributing 32% of total revenue, improving targeting accuracy by 25% and guiding where business effort would pay off most.</p>
+    </div>
+
+    <div class="card">
+      <h3>Airline Route Profitability Analysis</h3>
+      <div class="meta">SQL, Excel, Power BI &nbsp;|&nbsp; Jun 2025 – Jul 2025</div>
+      <p><b>Problem:</b> Route-level profitability wasn't visible, making it hard to tell which routes were worth investing in versus cutting.</p>
+      <p><b>Solution:</b> Cleaned and transformed route and revenue data in SQL and Excel, then built a Power BI dashboard tracking route-level KPIs.</p>
+      <p><b>Outcome:</b> Clear, stakeholder-ready view of high- and low-performing routes to support data-driven business decisions.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+  <h2>My <span>Certifications</span></h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Certified Data Analyst – Datamites (2025)</h3>
+      <p>112 Hours Training</p>
+    </div>
+
+    <div class="card">
+      <h3>Certified Data Analyst – IABAC (2026)</h3>
+      <p>International Certification</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2><span>Contact</span> Me</h2>
+  <p>Email: bagiyuvaraj5@gmail.com</p>
+  <p>Phone: +91 7411188579</p>
+  <p>Location: Karnataka, India</p>
+</section>
+
+<footer>
+  © 2026 Yuvaraj Bagi | Data Analyst Portfolio
+</footer>
+
+</body>
+</html>
